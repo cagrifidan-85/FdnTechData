@@ -1,0 +1,31 @@
+2021-04-25 01:34:38.624 +03:00 [ERR] Location: WebAPI.Controllers.AlarmsController.Add (WebAPI) Message: Value cannot be null. (Parameter 'source') Status: 500
+2021-04-25 01:59:19.813 +03:00 [ERR] Location: WebAPI.Controllers.MachinesController.Add (WebAPI) Message: An error occurred while updating the entries. See the inner exception for details. Status: 500
+2021-04-25 02:02:23.657 +03:00 [ERR] Location: WebAPI.Controllers.MachinesController.Add (WebAPI) Message: An error occurred while updating the entries. See the inner exception for details.Detail:MySqlConnector.MySqlException (0x80004005): Column 'SerialNumber' cannot be null
+   at MySqlConnector.Core.ServerSession.ReceiveReplyAsyncAwaited(ValueTask`1 task) in /_/src/MySqlConnector/Core/ServerSession.cs:line 835
+   at MySqlConnector.Core.ResultSet.ReadResultSetHeaderAsync(IOBehavior ioBehavior) in /_/src/MySqlConnector/Core/ResultSet.cs:line 50
+   at MySqlConnector.MySqlDataReader.ActivateResultSet(CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlDataReader.cs:line 135
+   at MySqlConnector.MySqlDataReader.CreateAsync(CommandListPosition commandListPosition, ICommandPayloadCreator payloadCreator, IDictionary`2 cachedProcedures, IMySqlCommand command, CommandBehavior behavior, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlDataReader.cs:line 444
+   at MySqlConnector.Core.CommandExecutor.ExecuteReaderAsync(IReadOnlyList`1 commands, ICommandPayloadCreator payloadCreator, CommandBehavior behavior, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/CommandExecutor.cs:line 60
+   at MySqlConnector.MySqlCommand.ExecuteReaderAsync(CommandBehavior behavior, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlCommand.cs:line 311
+   at MySqlConnector.MySqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlCommand.cs:line 305
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken) Status: 500
+2021-04-25 02:03:50.078 +03:00 [ERR] Location: WebAPI.Controllers.MachinesController.Add (WebAPI) Message: An error occurred while updating the entries. See the inner exception for details.Detail:Column 'SerialNumber' cannot be null Status: 500
+2021-04-25 02:06:18.681 +03:00 [ERR] Location: WebAPI.Controllers.MachinesController.Add (WebAPI) Message: An error occurred while updating the entries. See the inner exception for details.Detail:Column 'SerialNumber' cannot be null Status: 500
+2021-04-25 02:09:09.044 +03:00 [ERR] Location: WebAPI.Controllers.AlarmsController.Add (WebAPI) Message: Value cannot be null. (Parameter 'source')System.ArgumentNullException: Value cannot be null. (Parameter 'source')
+   at System.Linq.ThrowHelper.ThrowArgumentNullException(ExceptionArgument argument)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at WebAPI.Controllers.AlarmsController.Add(Object Alarms) in C:\Users\afidan\source\repos\FdnTechData\WebAPI\Controllers\AlarmsController.cs:line 104
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted) Status: 500
+2021-04-25 02:10:28.250 +03:00 [ERR] Location: WebAPI.Controllers.AlarmsController.Add (WebAPI) Message: Value cannot be null. (Parameter 'source') Status: 500
+2021-04-25 02:17:59.420 +03:00 [ERR] Location: WebAPI.Controllers.AlarmsController.Add (WebAPI) Message: Value cannot be null. (Parameter 'source') Status: 500
+2021-04-25 02:19:04.658 +03:00 [ERR] Location: WebAPI.Controllers.AlarmsController.Add (WebAPI) Message: Value cannot be null. (Parameter 'source') Status: 500
+2021-04-25 02:22:55.672 +03:00 [ERR] Location: WebAPI.Controllers.LaserController.Add (WebAPI) Message: Value cannot be null. (Parameter 'source') Status: 500

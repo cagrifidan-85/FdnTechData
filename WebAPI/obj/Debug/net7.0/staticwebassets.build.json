@@ -1,0 +1,537 @@
+{
+  "Version": 1,
+  "Hash": "aVSs6BCEei5Sy3as1u/wXYSy9A00eDP2cVqE5c4IHtw=",
+  "Source": "WebAPI",
+  "BasePath": "_content/WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "WebAPI/wwwroot",
+      "Source": "WebAPI",
+      "ContentRoot": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/",
+      "BasePath": "_content/WebAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/html/terms.html",
+      "SourceId": "WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/",
+      "BasePath": "_content/WebAPI",
+      "RelativePath": "html/terms#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "oekz5u7y75",
+      "Integrity": "EJ/hGn0IHM1UaJrLfeGO8fmvayaQuwgeAUcFZ9WKR9g=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/html/terms.html"
+    },
+    {
+      "Identity": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/swagger-ui/custom.css",
+      "SourceId": "WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/",
+      "BasePath": "_content/WebAPI",
+      "RelativePath": "swagger-ui/custom#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2wzldic268",
+      "Integrity": "8p2D+VJ6rrRvTCmPa1qEyCc+XoeBmwYOew12ZVrIoR4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/swagger-ui/custom.css"
+    },
+    {
+      "Identity": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/swagger-ui/custom.js",
+      "SourceId": "WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/",
+      "BasePath": "_content/WebAPI",
+      "RelativePath": "swagger-ui/custom#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "b7wg3t7mpv",
+      "Integrity": "B241eCgOOt8TTAsZycDrrJLfFUZ+F3t5OodIleuI8T8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/swagger-ui/custom.js"
+    },
+    {
+      "Identity": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/swagger-ui/resources/favicon.ico",
+      "SourceId": "WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/",
+      "BasePath": "_content/WebAPI",
+      "RelativePath": "swagger-ui/resources/favicon#[.{fingerprint}]?.ico",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2vox91vka1",
+      "Integrity": "HjnXKb4QQ0V2togiWhBsKXsXuUmLrm40OyN4zpv67j0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/swagger-ui/resources/favicon.ico"
+    },
+    {
+      "Identity": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/swagger-ui/resources/fdntech-logo.png",
+      "SourceId": "WebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/",
+      "BasePath": "_content/WebAPI",
+      "RelativePath": "swagger-ui/resources/fdntech-logo#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "p3qjox5l4w",
+      "Integrity": "GykBrksqQaC63xiv+iM6YtDQ05/HEs9w9qJSsdX4kDQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/swagger-ui/resources/fdntech-logo.png"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "html/terms.html",
+      "AssetFile": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/html/terms.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "145"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EJ/hGn0IHM1UaJrLfeGO8fmvayaQuwgeAUcFZ9WKR9g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 12 May 2025 14:20:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-EJ/hGn0IHM1UaJrLfeGO8fmvayaQuwgeAUcFZ9WKR9g="
+        }
+      ]
+    },
+    {
+      "Route": "html/terms.oekz5u7y75.html",
+      "AssetFile": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/html/terms.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "145"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EJ/hGn0IHM1UaJrLfeGO8fmvayaQuwgeAUcFZ9WKR9g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 12 May 2025 14:20:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "oekz5u7y75"
+        },
+        {
+          "Name": "label",
+          "Value": "html/terms.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-EJ/hGn0IHM1UaJrLfeGO8fmvayaQuwgeAUcFZ9WKR9g="
+        }
+      ]
+    },
+    {
+      "Route": "swagger-ui/custom.2wzldic268.css",
+      "AssetFile": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/swagger-ui/custom.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "703"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8p2D+VJ6rrRvTCmPa1qEyCc+XoeBmwYOew12ZVrIoR4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 12 May 2025 14:20:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2wzldic268"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger-ui/custom.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8p2D+VJ6rrRvTCmPa1qEyCc+XoeBmwYOew12ZVrIoR4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger-ui/custom.b7wg3t7mpv.js",
+      "AssetFile": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/swagger-ui/custom.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1242"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"B241eCgOOt8TTAsZycDrrJLfFUZ+F3t5OodIleuI8T8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 12 May 2025 14:20:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "b7wg3t7mpv"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger-ui/custom.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-B241eCgOOt8TTAsZycDrrJLfFUZ+F3t5OodIleuI8T8="
+        }
+      ]
+    },
+    {
+      "Route": "swagger-ui/custom.css",
+      "AssetFile": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/swagger-ui/custom.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "703"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8p2D+VJ6rrRvTCmPa1qEyCc+XoeBmwYOew12ZVrIoR4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 12 May 2025 14:20:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8p2D+VJ6rrRvTCmPa1qEyCc+XoeBmwYOew12ZVrIoR4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger-ui/custom.js",
+      "AssetFile": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/swagger-ui/custom.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1242"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"B241eCgOOt8TTAsZycDrrJLfFUZ+F3t5OodIleuI8T8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 12 May 2025 14:20:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-B241eCgOOt8TTAsZycDrrJLfFUZ+F3t5OodIleuI8T8="
+        }
+      ]
+    },
+    {
+      "Route": "swagger-ui/resources/favicon.2vox91vka1.ico",
+      "AssetFile": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/swagger-ui/resources/favicon.ico",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "12463"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HjnXKb4QQ0V2togiWhBsKXsXuUmLrm40OyN4zpv67j0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 12 May 2025 14:20:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2vox91vka1"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger-ui/resources/favicon.ico"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HjnXKb4QQ0V2togiWhBsKXsXuUmLrm40OyN4zpv67j0="
+        }
+      ]
+    },
+    {
+      "Route": "swagger-ui/resources/favicon.ico",
+      "AssetFile": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/swagger-ui/resources/favicon.ico",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "12463"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HjnXKb4QQ0V2togiWhBsKXsXuUmLrm40OyN4zpv67j0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 12 May 2025 14:20:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HjnXKb4QQ0V2togiWhBsKXsXuUmLrm40OyN4zpv67j0="
+        }
+      ]
+    },
+    {
+      "Route": "swagger-ui/resources/fdntech-logo.p3qjox5l4w.png",
+      "AssetFile": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/swagger-ui/resources/fdntech-logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "46164"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GykBrksqQaC63xiv+iM6YtDQ05/HEs9w9qJSsdX4kDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 12 May 2025 14:20:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "p3qjox5l4w"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger-ui/resources/fdntech-logo.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-GykBrksqQaC63xiv+iM6YtDQ05/HEs9w9qJSsdX4kDQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger-ui/resources/fdntech-logo.png",
+      "AssetFile": "/Users/n9029261/Documents/GitHub/FdnTechData/WebAPI/wwwroot/swagger-ui/resources/fdntech-logo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "46164"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GykBrksqQaC63xiv+iM6YtDQ05/HEs9w9qJSsdX4kDQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 12 May 2025 14:20:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-GykBrksqQaC63xiv+iM6YtDQ05/HEs9w9qJSsdX4kDQ="
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+2021-06-08 11:27:18.204 +03:00 [ERR] Location: WebAPI.Controllers.AlarmsController.Add (WebAPI) Message: Cannot convert null to 'int' because it is a non-nullable value type Status: 500
+2021-06-08 11:28:44.123 +03:00 [ERR] Location: WebAPI.Controllers.AlarmsController.Add (WebAPI) Message: Cannot convert null to 'int' because it is a non-nullable value type Status: 500
+2021-06-08 17:11:12.343 +03:00 [WRN] Failed to determine the https port for redirect.
+2021-06-08 17:11:41.527 +03:00 [ERR] Location: WebAPI.Controllers.LaserController.Add (WebAPI) Message: Input string was not in a correct format. Status: 500
+2021-06-08 17:12:02.555 +03:00 [ERR] Location: WebAPI.Controllers.LaserController.Add (WebAPI) Message: Input string was not in a correct format. Status: 500
+2021-06-08 17:13:50.079 +03:00 [WRN] Failed to determine the https port for redirect.
+2021-06-08 17:14:41.958 +03:00 [ERR] Location: WebAPI.Controllers.LaserController.Add (WebAPI) Message: Input string was not in a correct format. Status: 500
+2021-06-08 17:15:31.623 +03:00 [WRN] Failed to determine the https port for redirect.
+2021-06-08 17:15:50.718 +03:00 [ERR] Location: WebAPI.Controllers.LaserController.Add (WebAPI) Message: Input string was not in a correct format. Status: 500
+2021-06-08 17:19:15.576 +03:00 [ERR] Location: WebAPI.Controllers.LaserController.Add (WebAPI) Message: Input string was not in a correct format. Status: 500
