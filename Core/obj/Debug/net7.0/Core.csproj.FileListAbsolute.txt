@@ -1,0 +1,15 @@
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/bin/Debug/net7.0/Core.deps.json
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/bin/Debug/net7.0/Core.runtimeconfig.json
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/bin/Debug/net7.0/Core.dll
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/bin/Debug/net7.0/Core.pdb
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/obj/Debug/net7.0/Core.csproj.AssemblyReference.cache
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/obj/Debug/net7.0/Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/obj/Debug/net7.0/Core.AssemblyInfoInputs.cache
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/obj/Debug/net7.0/Core.AssemblyInfo.cs
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/obj/Debug/net7.0/Core.csproj.CoreCompileInputs.cache
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/obj/Debug/net7.0/Core.dll
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/obj/Debug/net7.0/refint/Core.dll
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/obj/Debug/net7.0/Core.pdb
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/obj/Debug/net7.0/Core.genruntimeconfig.cache
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/obj/Debug/net7.0/ref/Core.dll
+/Users/n9029261/Documents/GitHub/FdnTechData/Core/obj/Debug/net7.0/Core.sourcelink.json

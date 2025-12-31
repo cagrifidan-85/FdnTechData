@@ -1,0 +1,23 @@
+﻿using Core.Entities;
+using Core.Entities.Concrete;
+using Microsoft.EntityFrameworkCore;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Linq.Expressions;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Core.DataAccess.Abstract
+{
+public interface IEnitityRepository<T> where T : class, IEntity, new()
+    {
+        Task<T> Get(Expression<Func<T, bool>> filter);
+
+        Task<List<T>> GetList(Expression<Func<T, bool>> filter = null);
+
+        Task Add(T entity);
+        Task Update(T entity);
+        Task Delete(T entity);
+    }
+}
